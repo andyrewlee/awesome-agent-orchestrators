@@ -364,6 +364,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 - [openfang](https://github.com/RightNow-AI/openfang) - Open-source agent operating system.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding agent at the process and socket boundary so model traffic, shell exit codes, per-turn file changes and MCP JSON-RPC share one timeline, then replays the run offline with the network off or forks it from a checkpoint onto a different model.
 - [ox](https://github.com/sageox/ox) - The team hivemind: persistent context recorded once and recalled across agents, machines, and teammates, as a Go CLI.
+- [Prismor](https://github.com/PrismorSec/prismor) - Checks each tool call against a policy before it runs and keeps secrets out of the model, for Claude Code, Codex, Cursor, OpenCode and others.
 - [Rivet Agents](https://github.com/rivet-dev/agents) - Daemon, HTTP/SSE API, and TypeScript SDK for driving six coding agents inside E2B, Daytona, Modal, Cloudflare Containers, or Docker.
 - [RocketRide](https://github.com/rocketride-org/rocketride-server) - AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-builders building durable AI at production scale. Runs CrewAI, LangChain, LlamaIndex and Deep Agents nodes in one pipeline and exposes a built-in MCP server to coding agents.
 - [sandcastle](https://github.com/mattpocock/sandcastle) - Orchestrate sandboxed coding agents in TypeScript with sandcastle.run().

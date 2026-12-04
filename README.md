@@ -96,6 +96,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 - [Antumi](https://github.com/flyhero/antumi) - Multi-agent workbench for Claude Code, Codex, Cursor and more: see your quota, keep working when it runs out, run tasks in parallel, and let agents delegate. Apache.
 - [Aperant](https://github.com/AndyMik90/Aperant) - Runs up to 12 agent terminals with a self-validating QA loop and automatic conflict resolution when merging back to main.
 - [ateam](https://github.com/clawnify/ateam) - macOS and iPhone app orchestrating Claude Code, OpenCode, and Codex crews, each isolated in its own git worktree.
+- [Athas](https://github.com/athasdev/athas) - Lightweight cross-platform code editor in Rust with coding agents built in: run Claude Code, Codex, Gemini CLI, Copilot, and OpenCode through ACP in one GPU-drawn workspace with Git, terminal, and PR review on the side.
 - [automaker](https://github.com/AutoMaker-Org/automaker) - Describe features on a Kanban board and agents implement them in isolated worktrees, running tests and committing as they go.
 - [bb](https://github.com/get-bb/bb) - Self-controlling agentic IDE that orchestrates multiple coding agents in live threads you can follow, steer, or hand off, driven from a desktop app, web app, CLI, or HTTP API.
 - [Berd](https://github.com/block/berd) - Block's open-source desktop app for working with AI agents: project chats with per-folder worktree behavior over the Goose backend, with agents, skills, connections, and agent sharing in one place.

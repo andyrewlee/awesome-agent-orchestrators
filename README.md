@@ -348,6 +348,7 @@ Unattended agents driven by an external source — an issue queue, a work board,
 - [symphony](https://github.com/openai/symphony) - Turns project work into isolated autonomous runs, so teams manage the work rather than supervise the agent.
 - [Tale](https://github.com/tale-project/tale) - Runs project-board tasks in persistent sandboxes, with manager-agent delegation and deliverable review. Supports Claude Code, Codex, OpenCode, and other configured runtimes.
 - [Taskuary](https://github.com/ldbumble/taskuary) - Local-first work inbox that triages email, chat, issue trackers, and scheduled reports into supervised Claude Code, Codex, Gemini, Cursor, or Copilot CLI runs, with conflict-aware queuing, live terminals, and approval-gated replies.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hostable business-operations workspace where tasks assigned to agents run against shared data tables, files and knowledge, hold chosen actions for human approval in an Inbox, and repeat as Temporal-backed workflows. Anthropic, OpenAI, Google, xAI and Azure models.
 
 ## Agent Infrastructure & Primitives
 

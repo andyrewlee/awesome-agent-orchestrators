@@ -266,6 +266,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 - [Fusion](https://github.com/Runfusion/Fusion) - Multi-node orchestrator with a kanban board, plan-review-execute gates, per-task worktrees, and hierarchical missions.
 - [gastown](https://github.com/gastownhall/gastown) - Scales to 20-30 agents with a coordinator, git-backed issue tracking, health watchdogs, and a Bors-style merge queue.
 - [hcom](https://github.com/aannoo/hcom) - Lets agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity, Cursor, OpenCode, Kilo, and more.
+- [headagent](https://github.com/furkanyesildag/headagent) - A lead on any model asks you the key decisions, routes each task to a member in its own git worktree (local models via OpenCode too), reviews the real diff, and a second vendor audits it; also an MCP server, so an agent can start a team. Claude Code, Codex, Antigravity, Gemini CLI, OpenCode.
 - [kodo](https://github.com/ikamensh/kodo) - Directs agents through work cycles where a separate agent independently verifies each result. Claude Code, Codex, Gemini CLI.
 - [loki-mode](https://github.com/asklokesh/loki-mode) - PRD-to-deployed-product SDLC with 41 agents in 8 swarms, nine quality gates, and blind three-reviewer code review. Source-available under BUSL-1.1.
 - [Mastra](https://github.com/mastra-ai/mastra) - TypeScript framework for building and orchestrating AI agents and workflows, with memory, tools, evals, and MCP support.

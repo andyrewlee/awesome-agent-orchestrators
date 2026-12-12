@@ -252,6 +252,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 - [Bello](https://github.com/Makson179/Bello) - Coding harness that runs a coder with optional runtime supervisor, completion reviewer and adversary agents, each configured independently, plus optional local distillation of tool output. Codex, Claude Code.
 - [Brigade](https://github.com/gmpetrov/brigade) - AI teammates for support, marketing, sales, and code, each with its own job, computer, apps, and shared memory, starting from triggers or schedules and asking a person before the app actions you choose. Claude Code, Codex.
 - [buzz](https://github.com/block/buzz) - Agents are first-class members of shared channels on a Nostr relay you own, with their own keys and audit trails. Claude Code, Codex, Goose.
+- [cc-huddle](https://github.com/geezerrrr/cc-huddle) - Claude Code plugin where a team of sessions plans together, waits for your approval, then builds in parallel worktrees with reviews. Claude Code.
 - [claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) - Workspace for mixing different vendors' CLI agents in one visible collaboration session.
 - [ClawTeam](https://github.com/HKUDS/ClawTeam) - Agents spawn and manage their own teammates from one command, coordinating through file-based or P2P inboxes across tmux worktrees.
 - [CLI Agent Orchestrator (CAO)](https://github.com/awslabs/cli-agent-orchestrator) - Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions.

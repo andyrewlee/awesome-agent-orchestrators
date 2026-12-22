@@ -274,6 +274,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 - [corellis](https://github.com/CorellisOrg/Corellis) - Multi-agent governance framework for OpenClaw — goal decomposition, fleet-wide memory, correction propagation, and approval workflows for 20+ agent fleets.
 - [crewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing, autonomous AI agents that collaborate through defined roles, tools, and task delegation.
 - [Crewly](https://github.com/stevehuang0115/crewly) - Runs teams of role-based coding agents with task delegation, shared memory and a live web dashboard. Claude Code, Codex, Gemini CLI, OpenCode.
+- [EmperorClaw](https://github.com/emperorclaw/emperorclaw) - Self-hosted control plane where Hermes, OpenClaw, and other MCP agents work from shared tasks, an org chart, approval gates, and per-agent budgets, with iPhone and Apple Watch apps. Hermes, OpenClaw, Claude, Codex.
 - [Fusion](https://github.com/Runfusion/Fusion) - Multi-node orchestrator with a kanban board, plan-review-execute gates, per-task worktrees, and hierarchical missions.
 - [gastown](https://github.com/gastownhall/gastown) - Scales to 20-30 agents with a coordinator, git-backed issue tracking, health watchdogs, and a Bors-style merge queue.
 - [hcom](https://github.com/aannoo/hcom) - Lets agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity, Cursor, OpenCode, Kilo, and more.

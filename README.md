@@ -413,6 +413,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 - [House Party Protocol](https://github.com/rusharlabs/house-party-protocol) - Coordinates Claude Code and Codex CLI teams through spec-driven waves, parallel lanes, independent-family review, and artifact-bound human approvals.
 - [InsForge](https://github.com/InsForge/InsForge) - All-in-one open-source backend platform for agentic coding: your coding agent gets database, auth, storage, and compute in one deploy.
 - [kanzo](https://github.com/emanuele-em/kanzo) - Self-hosted kanban for humans and agents: a browser board and an MCP server in one 4 MB binary, so you and your coding agents work on the same tasks and agents move cards while you watch.
+- [keelboard](https://github.com/innovestrum/keelboard) - Local board where the questions of all your Claude Code sessions wait on one page: answer there or in the chat, the first answer counts, and the agent goes on. Also usable as an MCP server and from the command line.
 - [LazyMind](https://github.com/LazyAGI/LazyMind) - Self-hosted Skill runtime for Codex and DeepSeek Harness, with persisted workflow state, review checkpoints, and artifacts.
 - [LionClaw](https://github.com/moshthepitt/lionclaw) - Local control plane running coding agents as durable, auditable workers with explicit state, skills, and checkpoints.
 - [Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP backend for shared memory, document search, and code indexing on ClickHouse. Claude Code, Codex, and Cursor.

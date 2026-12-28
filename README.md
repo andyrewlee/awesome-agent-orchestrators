@@ -457,6 +457,7 @@ Always-on agents you reach over chat or a desktop app. They remember across sess
 - [Coworker](https://github.com/accomplish-ai/coworker) - Open source AI coworker that lives on your desktop. Formerly accomplish.
 - [denchclaw](https://github.com/DenchHQ/DenchClaw) - Managed OpenClaw framework aimed at CRM, sales automation, and outreach.
 - [Dodaios](https://github.com/dodaios/dodaios) - Desktop voice and chat assistant for Windows, macOS, and Linux that runs CLI coding agents such as Claude Code, Codex, and Gemini CLI side by side in Git worktrees, with memory, scheduled routines, and any single model key or local models via Ollama.
+- [dusk bot](https://github.com/DuskBotAI/duskbot) - Desktop chat app for macOS, Windows, and Linux where each bot has its own memory, browser, and desktop, with group chats, scheduled routines, and import from Grok Bot, OpenClaw, and Hermes Agent. Runs Claude Code, Codex, Gemini CLI, OpenCode, and local models. Source-available (PolyForm Noncommercial).
 - [ghostclaw](https://github.com/b1rdmania/ghostclaw) - An AI that lives on your computer and does things for you.
 - [Grux](https://github.com/dotcomjack/grux) - Native macOS agent that runs agent swarms in parallel, opens terminal sessions it can undo, and reaches your mail, calendar and meetings; runs on a local Ollama model or your own Anthropic key, and any coding agent can drive it over MCP or its CLI.
 - [hermes-agent](https://github.com/NousResearch/hermes-agent) - Self-improving harness with persistent cross-session memory and auto-generated skill documents.

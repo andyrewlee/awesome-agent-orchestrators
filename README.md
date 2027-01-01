@@ -454,6 +454,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 - [Speakeasy control plane](https://github.com/speakeasy-api/gram) - MCP gateway for Claude Code, Cursor, Codex, and custom agents, with identity-based tool access, per-action security policies, and audit logs.
 - [sub-agents-skills](https://github.com/shinpr/sub-agents-skills) - Portable Markdown definitions that route a task to a chosen backend, model, effort level, and permission set.
 - [Temporality](https://github.com/RuslanGabbasov/temporality) - Open-source, self-hosted runtime and control plane for agents built on its Agent Kernel, with Temporal-backed durable workflows, sandboxed tool execution, human approvals, execution traces, and reusable knowledge and skills.
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway in one Go binary that gives Claude Code, Codex, Cursor and Cline one local endpoint, with failover between provider accounts and per-key budgets.
 - [Unified AI System](https://github.com/happy520ai/unified-ai-system) - Self-hosted gateway and agent control plane that puts prompt enhancement, virtual-key budgets, response caching and a hash-chained audit trail in front of OpenAI-compatible, Anthropic and Gemini traffic, and re-exposes governed tools over MCP to Codex, Cursor and Cline.
 
 ## Personal Assistants

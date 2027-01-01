@@ -436,6 +436,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs Claude Code, Codex, Gemini CLI, opencode, and Aider on a clone of the project inside a local micro-VM or container, with a network allowlist and per-hunk review of the changes.
 - [NemoClaw](https://github.com/NVIDIA/NemoClaw) - Runs Hermes, LangChain Deep Agents, and OpenClaw inside NVIDIA OpenShell with managed inference.
 - [neuralyzer](https://github.com/gintasz/neuralyzer) - Lets an agent wipe its own session context and re-run the first message, making Ralph loops easier to engineer.
+- [next-vibe](https://github.com/techfreaque/next-vibe) - Self-hosted TypeScript framework and chat app whose agents start background sub-agents, run on a schedule, and call any endpoint as a tool, with the same endpoints open over CLI and MCP. Claude Code, Codex, and Antigravity CLIs, or API models.
 - [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) - Workflow layer for OpenAI Codex CLI: stronger default sessions, reusable skills, native hooks, HUD/status surfaces, project guidance, and team-style execution commands.
 - [Omnara](https://github.com/omnara-ai/omnara) - The open-source managed agent platform, self-hostable - an alternative to Claude Managed Agents and OpenAI's Agents API.
 - [omnigent](https://github.com/omnigent-ai/omnigent) - Meta-harness running Claude Code, Codex, Cursor, OpenCode, Hermes, Pi, or custom YAML agents against swappable sandbox backends, with policy enforcement.
